@@ -1,16 +1,33 @@
-# Dávio Carvalho
+<h1 align="center">Dávio Carvalho</h1>
+<p align="center"><strong>Engenharia de Dados · Business Intelligence · Python</strong></p>
+<p align="center"><a href="https://www.linkedin.com/in/daviocarvalho2001/">LinkedIn</a> · <a href="#projetos">Projetos</a> · <a href="https://github.com/Davio27">GitHub anterior</a></p>
 
-Este é meu perfil atual no GitHub. Perdi o acesso à minha conta anterior, [@Davio27](https://github.com/Davio27), onde ainda estão disponíveis alguns dos meus projetos.
+<img align="right" width="235" alt="Animação de programação do meu perfil original" src="https://media.giphy.com/media/2IudUHdI075HL02Pkk/giphy.gif">
 
-Trabalho com engenharia de dados e Business Intelligence. Comecei como assistente de Analytics e passei a atuar como analista júnior de engenharia de dados. Hoje construo pipelines no Google Cloud, automatizo rotinas em Python e preparo dados para quem acompanha o negócio pelo Power BI.
+## 👋 Olá, pode me chamar de Dave!
 
-## Meu trabalho com dados
+Comecei como assistente de Analytics, trabalhando com a informação que chega aos relatórios. Hoje, como analista júnior de engenharia de dados, cuido também do caminho que ela percorre até lá. Construo pipelines no Google Cloud, escrevo transformações em SQL e automatizo cargas com Python e Airflow.
 
-Uso SQL para transformar dados no BigQuery, da ingestão às tabelas que alimentam os relatórios. Organizo essas transformações em camadas e uso o Airflow para agendar cargas e acompanhar falhas. Minha experiência com desenvolvimento web também entra nos projetos de dados. Com Flask, consigo levar o resultado de uma coleta até uma aplicação que as pessoas podem consultar.
+Minha formação técnica em Desenvolvimento de Sistemas pela ETEC Bento Quirino também aparece no meu trabalho com dados. Gosto de usar Flask para transformar uma consulta ou uma coleta em uma aplicação que outras pessoas consigam explorar.
+
+<br clear="both">
+
+## 🛠️ Ferramentas que uso
+
+| No dia a dia | Como aplico |
+| --- | --- |
+| **BigQuery · SQL · Oracle** | Organizo os dados em camadas e preparo tabelas e consultas para análise. |
+| **Python · Airflow** | Integro APIs, agendo cargas e acompanho a execução dos pipelines. |
+| **Power BI · Flask · Chart.js** | Crio relatórios e aplicações para explorar indicadores e séries históricas. |
 
 ## Projetos
 
-- **Monitoramento de câmbio.** Construí um pipeline que coleta cotações de cinco moedas em relação ao real, guarda o histórico em SQLite e apresenta a variação em um painel Flask com Chart.js. A rotina de atualização usa GitHub Actions. [Ver o projeto](https://github.com/Davio27/JOB-Projeto-Engenharia-de-Dados)
-- **Dashboard de COVID-19.** Usei Python e pandas para organizar séries históricas em Parquet. No painel Flask, é possível selecionar um período e comparar a evolução dos casos entre estados brasileiros. [Ver o projeto](https://github.com/Davio27/Project_DashBoard_Covid19)
+### 💱 Monitoramento de câmbio
+Quanto o real variou frente ao dólar, ao euro e a outras três moedas? O projeto coleta cotações pela AwesomeAPI, guarda o histórico em SQLite e apresenta as variações em um painel Flask. A atualização é agendada pelo GitHub Actions. [Explorar o projeto de câmbio →](https://github.com/Davio27/JOB-Projeto-Engenharia-de-Dados)
 
-[LinkedIn](https://www.linkedin.com/in/daviocarvalho2001/) · [GitHub](https://github.com/Davio-Carvalho)
+### 📊 Dashboard de COVID-19
+Organizei séries históricas com pandas e Parquet para comparar a evolução dos casos entre estados brasileiros. O painel permite escolher o período e explorar os dados por região. [Explorar o dashboard →](https://github.com/Davio27/Project_DashBoard_Covid19)
+
+---
+
+**Meu perfil anterior** era [@Davio27](https://github.com/Davio27). Perdi o acesso àquela conta, onde alguns dos meus projetos continuam disponíveis. Hoje publico por aqui, como **@Davio-Carvalho**.
