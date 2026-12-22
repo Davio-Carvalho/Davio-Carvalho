@@ -2,7 +2,7 @@
 <p align="center"><strong>Engenharia de Dados · Business Intelligence · Python</strong></p>
 <p align="center"><a href="https://www.linkedin.com/in/daviocarvalho2001/">LinkedIn</a> · <a href="#projetos">Projetos</a> · <a href="https://github.com/Davio27">GitHub anterior</a></p>
 
-<img align="right" width="235" alt="Animação de programação do meu perfil original" src="https://media.giphy.com/media/2IudUHdI075HL02Pkk/giphy.gif">
+<img align="right" width="235" alt="Pinguim da Pudgy Penguins programando" src="https://media.giphy.com/media/unxCGmTuBvwo2djRLA/giphy.gif">
 
 ## 👋 Olá, pode me chamar de Dave!
 
