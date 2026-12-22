@@ -1,5 +1,7 @@
 # Dávio Carvalho
 
+Este é meu perfil atual no GitHub. Perdi o acesso à minha conta anterior, [@Davio27](https://github.com/Davio27), onde ainda estão disponíveis alguns dos meus projetos.
+
 Trabalho com engenharia de dados e Business Intelligence. Comecei como assistente de Analytics e passei a atuar como analista júnior de engenharia de dados. Hoje construo pipelines no Google Cloud, automatizo rotinas em Python e preparo dados para quem acompanha o negócio pelo Power BI.
 
 ## Meu trabalho com dados
